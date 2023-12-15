@@ -33,7 +33,7 @@
                     android:layout_width="70dp"
                     android:layout_height="70dp" />
 
-                <TextView android:id="@+id/mustafa_yildirim"
+                <TextView android:id="@+id/landownerName"
                     android:textStyle="bold"
                     android:layout_gravity="center_horizontal|center"
                     android:gravity="center"
@@ -46,14 +46,13 @@
                     android:text="@string/mustafa_yildirim_string"
                     />
 
-                <TextView android:id="@+id/_16_300_tl_year"
+                <TextView android:id="@+id/rentamount"
                     android:textSize="14sp"
-                    android:textColor="@color/_16_300_tl_year_color"
                     android:layout_marginLeft="125dp"
                     android:layout_marginTop="410dp"
                     android:layout_width="115.4dp"
                     android:layout_height="30.4dp"
-                    android:text="@string/_16_300_tl_year_string"
+                    android:text="16000TL/Year"
                     />
 
 
@@ -108,7 +107,7 @@
                         android:src="@drawable/vector_ek2" />
 
                     <ImageView
-                        android:id="@+id/notification"
+                        android:id="@+id/notificationicon"
                         android:layout_width="25.67dp"
                         android:layout_height="28dp"
                         android:layout_marginStart="300dp"
@@ -127,9 +126,9 @@
                 android:layout_height="wrap_content"
                 >
 
-                <ImageView android:id="@+id/image_1"
-                    android:src="@drawable/image5"
-                    android:contentDescription="image_1"
+                <ImageView android:id="@+id/image1"
+                    android:src="@drawable/image11"
+                    android:contentDescription="image11"
                     android:layout_marginStart="0dp"
                     android:layout_marginTop="0dp"
                     android:layout_width="319dp"
@@ -144,7 +143,7 @@
                     >
 
                     <View   android:id="@+id/ellipse_1"
-                        android:background="@drawable/ellipse_1_shape"
+                        android:background="@drawable/ellipse_3_shape"
                         android:layout_marginStart="-1dp"
                         android:layout_marginTop="-1dp"
                         android:layout_width="13dp"
@@ -158,7 +157,7 @@
                         android:layout_height="13dp" />
 
                     <View   android:id="@+id/ellipse_3"
-                        android:background="@drawable/ellipse_3_shape"
+                        android:background="@drawable/ellipse_1_shape"
                         android:layout_marginStart="59dp"
                         android:layout_marginTop="-1dp"
                         android:layout_width="13dp"
@@ -189,9 +188,9 @@
                 android:textColor="@color/_bg__navbar_ek1_color"
                 android:layout_marginStart="42dp"
                 android:layout_marginTop="475dp"
-                android:layout_width="103.9dp"
-                android:layout_height="25.9dp"
-                android:text="@string/ankara_string"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ankara/Ayas"
                 />
 
             <ImageView android:id="@+id/location"
@@ -201,16 +200,16 @@
                 android:layout_marginTop="477dp"
                 android:layout_width="22dp"
                 android:layout_height="22dp" />
+
             <TextView android:id="@+id/land_usage_condition__agriculture"
                 android:textSize="12sp"
                 android:textColor="@color/_bg__navbar_ek1_color"
                 android:layout_marginLeft="27dp"
-                android:layout_marginTop="501dp"
+                android:layout_marginTop="506dp"
                 android:layout_width="346.2dp"
                 android:layout_height="24.2dp"
                 android:text="@string/land_usage_condition__agriculture_string"
                 />
-
 
             <ImageView android:id="@+id/line_1"
                 android:src="@drawable/line_1"
@@ -259,13 +258,13 @@
                 />
 
             <RelativeLayout android:id="@+id/login_button_ek2"
-                android:layout_marginTop="659dp"
+                android:layout_marginTop="662dp"
                 android:layout_marginStart="200dp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 >
 
-                <View   android:id="@+id/rectangle_10_ek1"
+                <View   android:id="@+id/calculatebutton"
                     android:background="@drawable/rectangle_10_ek1_shape"
                     android:layout_marginStart="21dp"
                     android:layout_marginTop="4dp"
@@ -286,8 +285,19 @@
                     />
             </RelativeLayout>
 
+                <TextView android:id="@+id/resultoutput"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:textColor="@color/_bg__specificlistingpage_ek2_color"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="710dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Result    "
+                    />
+
             <RelativeLayout android:id="@+id/e_mail_textbox"
-                android:layout_marginTop="653dp"
+                android:layout_marginTop="656dp"
                 android:layout_marginStart="27dp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -301,8 +311,8 @@
                     android:layout_marginTop="5dp"
                     android:background="@drawable/rectangle_9_shape" />
 
-                <TextView
-                    android:id="@+id/monthly_income"
+                <EditText
+                    android:id="@+id/monthlyincometextbox"
                     android:layout_width="118.17dp"
                     android:layout_height="32.2dp"
                     android:layout_gravity="center_horizontal|center"
@@ -319,7 +329,7 @@
                 android:src="@drawable/line_3"
                 android:contentDescription="line_3"
                 android:layout_marginStart="11dp"
-                android:layout_marginTop="714dp"
+                android:layout_marginTop="734dp"
                 android:layout_width="360dp"
                 android:layout_height="1dp" />
 
@@ -330,18 +340,17 @@
                 android:layout_height="wrap_content"
                 >
 
-                <View   android:id="@+id/rectangle_10_ek2"
+                <View   android:id="@+id/rentbutton"
                     android:background="@drawable/rectangle_10_ek2_shape"
                     android:layout_marginStart="0dp"
                     android:layout_marginTop="3dp"
                     android:layout_width="253dp"
                     android:layout_height="38dp" />
 
-                <TextView android:id="@+id/rent"
+                <TextView android:id="@+id/rentTextView"
                     android:textStyle="bold"
-                    android:layout_gravity="center_horizontal|center"
                     android:gravity="center"
-                    android:textSize="20sp"
+                    android:textSize="16sp"
                     android:textColor="@color/_bg__specificlistingpage_ek2_color"
                     android:layout_marginLeft="17dp"
                     android:layout_marginTop="9dp"
@@ -359,14 +368,14 @@
                 >
 
                 <View
-                    android:id="@+id/rectangle_10"
+                    android:id="@+id/requestsellercontactbutton"
                     android:layout_width="253dp"
                     android:layout_height="38dp"
                     android:layout_marginStart="68dp"
                     android:layout_marginTop="742dp"
                     android:background="@drawable/rectangle_10_shape" />
 
-                <TextView android:id="@+id/request_seller_contact"
+                <TextView android:id="@+id/requestsellercontacttextview"
                     android:textStyle="bold"
                     android:layout_gravity="center_horizontal|center"
                     android:gravity="center"
