@@ -10,11 +10,11 @@ import android.widget.ImageView;
 public class notifications extends AppCompatActivity {
 
     ImageView applogo;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_notifications);
-
 
         applogo = findViewById(R.id.applogo);
         applogo.setOnClickListener(new View.OnClickListener() {

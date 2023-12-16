@@ -9,13 +9,11 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content" >
 
-
-
             <RelativeLayout android:id="@+id/page_specificlistingpage_ek1"
                 android:layout_marginTop="0dp"
                 android:layout_marginStart="0dp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_width="400dp"
+                android:layout_height="860dp"
                 >
 
 
@@ -61,18 +59,17 @@
                         android:background="@drawable/border"
                         android:ems="6"
                         android:inputType="text"
-                        android:text="      Search"
+                        android:hint="  Search"
                         android:textColor="#808080"/>
 
                     <ImageView
                         android:id="@+id/searchicon"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="103dp"
+                        android:layout_marginStart="213dp"
                         android:layout_marginTop="50dp"
                         android:contentDescription="vector_ek12"
                         android:src="@drawable/vector_ek12" />
-
 
                     <TextView
                         android:id="@+id/loginoptionbutton"
@@ -176,13 +173,12 @@
 
                 </RelativeLayout>
 
-
                 <RelativeLayout
                     android:id="@+id/efficiency_elements1"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="0dp"
-                    android:layout_marginTop="20dp">
+                    android:layout_marginTop="0dp">
 
                     <View
                         android:id="@+id/rectangle1"
@@ -202,16 +198,6 @@
                         android:layout_marginTop="375.62dp"
                         android:background="@drawable/image11"
                         />
-
-                    <ImageView
-                        android:id="@+id/bookmark1"
-                        android:layout_width="18dp"
-                        android:layout_height="25dp"
-                        android:layout_marginLeft="149dp"
-                        android:layout_marginTop="472dp"
-                        android:layout_marginRight="231dp"
-                        android:layout_marginBottom="342dp"
-                        android:background="@drawable/bookmark" />
 
                     <View
                         android:id="@+id/star10"
@@ -251,20 +237,17 @@
 
                     <TextView
                         android:id="@+id/listing1"
-                        android:layout_width="86dp"
-                        android:layout_height="16dp"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="60dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="70dp"
                         android:layout_marginTop="465dp"
                         android:text="Ankara/Ayas" />
 
                     <TextView
                         android:id="@+id/listing1price"
-                        android:layout_width="150dp"
-                        android:layout_height="16dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
-                        android:layout_marginLeft="55dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="65dp"
                         android:layout_marginTop="485dp"
                         android:text="16300TL/month"
                         android:textColor="@color/_16_300_tl_year_color"
@@ -275,12 +258,9 @@
                         android:id="@+id/rectangle2"
                         android:layout_width="140dp"
                         android:layout_height="160dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
                         android:layout_marginLeft="220dp"
                         android:layout_marginTop="358dp"
                         android:background="@drawable/rectangle2"/>
-
 
                     <ImageView
                         android:id="@+id/image2"
@@ -290,15 +270,6 @@
                         android:layout_marginTop="374dp"
                         android:background="@drawable/image6"
                         tools:ignore="DuplicateIds" />
-
-                    <ImageView
-                        android:id="@+id/bookmark2"
-                        android:layout_width="18dp"
-                        android:layout_height="25dp"
-                        android:layout_marginLeft="329dp"
-                        android:layout_marginTop="472dp"
-                        android:layout_marginBottom="342dp"
-                        android:background="@drawable/bookmark" />
 
                     <View
                         android:id="@+id/star20"
@@ -320,23 +291,18 @@
 
                     <TextView
                         android:id="@+id/listing2"
-                        android:layout_width="100dp"
-                        android:layout_height="30dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="230dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="245dp"
                         android:layout_marginTop="465dp"
                         android:gravity="center_horizontal|top"
                         android:text="Konya/Meram" />
 
                     <TextView
                         android:id="@+id/listing2price"
-                        android:layout_width="150dp"
-                        android:layout_height="16dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
-                        android:layout_marginLeft="240dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="250dp"
                         android:layout_marginTop="480dp"
                         android:text="7500TL/month"
                         android:textColor="@color/_16_300_tl_year_color"
@@ -347,8 +313,6 @@
                         android:id="@+id/rectangle3"
                         android:layout_width="140dp"
                         android:layout_height="160dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
                         android:layout_marginLeft="40dp"
                         android:layout_marginTop="530dp"
                         android:background="@drawable/rectangle2"/>
@@ -361,16 +325,6 @@
                         android:layout_marginTop="545dp"
                         android:background="@drawable/image2"
                         tools:ignore="DuplicateIds" />
-
-                    <ImageView
-                        android:id="@+id/bookmark3"
-                        android:layout_width="18dp"
-                        android:layout_height="25dp"
-                        android:layout_marginLeft="149dp"
-                        android:layout_marginTop="640dp"
-                        android:layout_marginRight="231dp"
-                        android:layout_marginBottom="342dp"
-                        android:background="@drawable/bookmark" />
 
                     <View
                         android:id="@+id/star30"
@@ -401,23 +355,18 @@
 
                     <TextView
                         android:id="@+id/listing3"
-                        android:layout_width="100dp"
-                        android:layout_height="16dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="50dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="65dp"
                         android:layout_marginTop="634dp"
                         android:gravity="center_horizontal|top"
                         android:text="Mersin/Tarsus" />
 
                     <TextView
                         android:id="@+id/listing3price"
-                        android:layout_width="150dp"
-                        android:layout_height="16dp"
-                        android:layout_alignParentLeft="true"
-                        android:layout_alignParentTop="true"
-                        android:layout_marginLeft="56dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="66dp"
                         android:layout_marginTop="655dp"
                         android:text="12500TL/month"
                         android:textColor="@color/_16_300_tl_year_color"
@@ -443,15 +392,6 @@
                         android:background="@drawable/image3"
                         tools:ignore="DuplicateIds" />
 
-                    <ImageView
-                        android:id="@+id/bookmark4"
-                        android:layout_width="18dp"
-                        android:layout_height="25dp"
-                        android:layout_marginLeft="329dp"
-                        android:layout_marginTop="640dp"
-                        android:layout_marginBottom="342dp"
-                        android:background="@drawable/bookmark" />
-
                     <View
                         android:id="@+id/star40"
                         android:layout_width="14dp"
@@ -463,25 +403,23 @@
 
                     <TextView
                         android:id="@+id/listing4"
-                        android:layout_width="86dp"
-                        android:layout_height="16dp"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="235dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="250dp"
                         android:layout_marginTop="635dp"
                         android:gravity="center_horizontal|top"
                         android:text="Bursa/Inegol" />
 
                     <TextView
                         android:id="@+id/listing4price"
-                        android:layout_width="150dp"
-                        android:layout_height="16dp"
-                        android:layout_marginLeft="235dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="246dp"
                         android:layout_marginTop="653dp"
                         android:text="10000TL/month"
                         android:textColor="@color/_16_300_tl_year_color"
                         android:textSize="12dp"
                         android:textStyle="bold" />
-
 
                     <View
                         android:id="@+id/rectangle5"
@@ -495,12 +433,32 @@
 
                     <ImageView
                         android:id="@+id/image5"
-                        android:layout_width="111.25dp"
-                        android:layout_height="84.02dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginLeft="55dp"
                         android:layout_marginTop="720dp"
                         android:background="@drawable/image5"
                         tools:ignore="DuplicateIds" />
+
+                    <TextView
+                        android:id="@+id/listing5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="70dp"
+                        android:layout_marginTop="810dp"
+                        android:gravity="center_horizontal|top"
+                        android:text="Ankara/Ayas" />
+
+                    <TextView
+                        android:id="@+id/listing5price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="70dp"
+                        android:layout_marginTop="827dp"
+                        android:text="8000TL/month"
+                        android:textColor="@color/_16_300_tl_year_color"
+                        android:textSize="12dp"
+                        android:textStyle="bold" />
 
                     <View
                         android:id="@+id/rectangle6"
@@ -512,14 +470,32 @@
 
                     <ImageView
                         android:id="@+id/image6"
-                        android:layout_width="111.25dp"
-                        android:layout_height="84.02dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginLeft="235dp"
                         android:layout_marginTop="720dp"
                         android:background="@drawable/image"
                         tools:ignore="DuplicateIds" />
 
+                    <TextView
+                        android:id="@+id/listing6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="245dp"
+                        android:layout_marginTop="810dp"
+                        android:gravity="center_horizontal|top"
+                        android:text="Konya/Meram" />
 
+                    <TextView
+                        android:id="@+id/listing6price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="250dp"
+                        android:layout_marginTop="827dp"
+                        android:text="9000TL/month"
+                        android:textColor="@color/_16_300_tl_year_color"
+                        android:textSize="12dp"
+                        android:textStyle="bold" />
 
                 </RelativeLayout>
 
